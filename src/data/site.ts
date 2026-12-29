@@ -8,7 +8,7 @@ export const siteConfig = {
   location: "Canada",
   availability: "Open to senior front-end conversations & collaborations",
   email: "syampradeep.ca@gmail.com",
-  url: "https://syamalamuru.dev",
+  url: "https://syamalamuru.is-a.dev",
   socials: {
     medium: "https://medium.com/@syampradeep.ca",
     github: "https://github.com/pixelbits01",
